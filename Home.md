@@ -1,4 +1,4 @@
-Welcome to the PointSystem wiki!
+> ### Welcome to the PointSystem wiki!
 
 Home
 Setup
