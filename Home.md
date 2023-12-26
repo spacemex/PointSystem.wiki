@@ -1,5 +1,5 @@
-> ### Welcome to the PointSystem wiki!
+# Welcome To Point System Wiki
 
-Home
-Setup
-How To (Coming Soon)
+### [Home](https://github.com/spacemex/PointSystem/wiki)
+### Setup
+###  How To (Coming Soon)
